@@ -64,9 +64,11 @@
 
 ### Software Dev Engineer - I
 [NatWest](https://www.natwest.com/) Jul 2026- Present
-- Optimized a production RAG Chatbot to respond ~3× faster  by eliminating backend bottlenecks and short-circuiting common queries, while preserving answer accuracy.
-- Built an async deep-health endpoint probing mongodb, auth, and LLM-gateway dependencies in parallel, returning actionable 503s on failure while treating slow-starting services as informational to avoid false-positives. 
-- Eliminated 215 false-positive drift alerts per month and reduced ERROR-log volume 35 % in the PCA-check-registry by root-causing a reconciliation bug in the collection initializer, improving startup reliability and on-call signal quality.
+- Optimized A Production-Grade Multi-Agent Orchestrator RAG Chatbot, reducing end-to-end latency by ~40% by implementing top-5 cluster reranking, bounded thread-pool execution, and cache-hit short-circuiting while maintaining response quality.
+- Debugged and resolved a collection-initialization reconciliation bug in the check-registry, eliminating 215 alerts/month and reducing ERROR logs by 35%, improving startup reliability and monitoring accuracy.
+- Engineered eOBAO (Electronic Onboarding & Account Opening) Exchange authentication in the AI-Authenticator by integrating opaque-tokens encapsulating JWTs to extract analyst user IDs, which verifies identities, & authorizes secure access to eOBAO  applications.
+- Developed an asynchronous deep-health monitoring module for eOBAO applications to probe various dependencies, returning actionable HTTP 200/503 responses to ensure monitoring and operational compliance during service initialization.
+- Automated end-to-end plausibility agent application submissions using Playwright to test edge cases and exception handling.
 
 ### Software Dev Engineer Intern
 [Amazon](https://www.amazon.com/) Jan 2026- Jun 2026
